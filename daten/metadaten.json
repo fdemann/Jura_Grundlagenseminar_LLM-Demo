@@ -8,5 +8,5 @@
   "torch": "2.15.0",
   "transformers": "5.24.1",
   "zufall": "nur Abschnitt „Ganze Strophe“ (Ziehen mit T = 1, Startwert 0); sonst Vorwärtsdurchläufe und Greedy Decoding",
-  "datum": "2026-12-06"
+  "datum": "2026-12-07"
 }
